@@ -4,7 +4,7 @@ import {pool} from "./config/db";
 import adminroutes from "./routes/adminroutes";
 import userroutes from "./routes/userroutes";
 const app =  express();
-app.use(cors({origin:"https://results-admin-frontend.vercel.app",
+app.use(cors({origin:["https://results-admin-frontend.vercel.app","http://localhost:5173"],
    methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true
 }));
